@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>W8 a Min – Healthy Salads, Kochi</title>
+<meta name="description" content="W8 a Min – Healthy salads in Edappally, Kochi. Good food. Real ingredients. Better you. 40 fresh salads, veg and non-veg.">
+<link rel="icon" type="image/png" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --green-900:#0f3d1f;
+    --green-700:#1f5a2a;
+    --green-500:#4f8a3c;
+    --green-200:#dfead2;
+    --cream:#f7f3e8;
+    --cream-2:#efe9d8;
+    --ink:#22301f;
+    --muted:#5b6a55;
+    --orange:#e8702a;
+    --veg:#2e7d32;
+    --nonveg:#c62828;
+    --amber:#b7791f;
+    --radius:18px;
+    --shadow:0 10px 30px rgba(15,61,31,.10);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6}
+  img{max-width:100%;display:block}
+  a{color:inherit}
+  .script{font-family:"Dancing Script","Brush Script MT",cursive;font-weight:600}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+  section{padding:84px 0}
+  .eyebrow{display:inline-block;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;color:var(--green-500);font-weight:600;margin-bottom:10px}
+  h2{font-size:clamp(1.9rem,3.6vw,2.7rem);color:var(--green-900);line-height:1.15;margin-bottom:14px}
+  .lead{color:var(--muted);font-size:1.05rem;max-width:620px}
+  .leaf-divider{display:flex;align-items:center;gap:12px;color:var(--green-500);margin:22px 0}
+  .leaf-divider::before,.leaf-divider::after{content:"";flex:1;height:1px;background:currentColor;opacity:.35}
+
+  /* Header */
+  header.top{position:sticky;top:0;z-index:50;background:rgba(247,243,232,.94);backdrop-filter:blur(8px);border-bottom:1px solid rgba(31,90,42,.08)}
+  .top-inner{display:flex;align-items:center;justify-content:space-between;height:72px}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--green-900)}
+  .brand img{height:62px;width:auto}
+  nav.menu{display:flex;gap:26px}
+  nav.menu a{text-decoration:none;font-weight:500;font-size:.95rem;color:var(--ink)}
+  nav.menu a:hover{color:var(--green-500)}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:999px;font-weight:600;text-decoration:none;font-size:.95rem;border:2px solid transparent;transition:transform .15s,background .2s}
+  .btn:hover{transform:translateY(-1px)}
+  .btn-primary{background:var(--green-700);color:#fff}
+  .btn-primary:hover{background:var(--green-900)}
+  .btn-ghost{border-color:var(--green-700);color:var(--green-700);background:transparent}
+  .btn-ghost:hover{background:var(--green-200)}
+  .menu-toggle{display:none;background:none;border:0;font-size:1.6rem;color:var(--green-900);cursor:pointer}
+
+  /* Hero */
+  .hero{position:relative;padding:70px 0 0;overflow:hidden;background:
+      radial-gradient(900px 500px at 85% 10%, #e6efd9 0%, transparent 60%),
+      linear-gradient(180deg,var(--cream),#f3eedc)}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+  .hero h1{font-size:clamp(2.6rem,5.4vw,4.2rem);color:var(--green-900);line-height:1.02;font-weight:700;letter-spacing:-.02em}
+  .hero .script-line{font-size:clamp(2.1rem,4.4vw,3.4rem);color:var(--green-700);margin-top:6px}
+  .hero .tag{margin-top:18px;font-size:1.15rem;font-weight:600;color:var(--ink)}
+  .hero .cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+  .hero-badges{display:flex;gap:26px;margin-top:38px;flex-wrap:wrap}
+  .hero-badges div{display:flex;align-items:center;gap:10px;font-size:.85rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--green-700)}
+  .badge-dot{width:44px;height:44px;border-radius:50%;border:2px solid var(--green-500);display:grid;place-items:center;color:var(--green-500);font-size:1.1rem;background:#fff}
+  .hero-photo{position:relative}
+  .hero-photo img{border-radius:28px;box-shadow:var(--shadow);aspect-ratio:1140/1030;object-fit:cover;width:100%}
+  .hero-stamp{position:absolute;right:-10px;bottom:24px;background:var(--green-700);color:#fff;padding:14px 22px;border-radius:14px;transform:rotate(-3deg);box-shadow:var(--shadow)}
+  .hero-stamp .script{font-size:1.7rem;line-height:1.1}
+  .hero-stamp .script span{color:#c8e6a0}
+  .hero-band{margin-top:70px;background:var(--green-900);color:#fff;text-align:center;padding:18px 16px;letter-spacing:.2em;text-transform:uppercase;font-size:.85rem;font-weight:600}
+
+  /* Story */
+  .story-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+  .rush{list-style:none;margin:18px 0 22px;display:grid;gap:12px}
+  .rush li{display:flex;gap:12px;align-items:center;background:#fff;border-radius:12px;padding:12px 16px;box-shadow:0 2px 8px rgba(0,0,0,.04)}
+  .rush li::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--orange);flex:none}
+  .choose{background:var(--green-200);border-radius:var(--radius);padding:22px 24px;margin:22px 0}
+  .choose p{margin:6px 0}
+  .quote{font-family:"Dancing Script",cursive;font-size:2rem;color:var(--green-700);text-align:center;margin:26px 0 10px}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:20px;text-align:center}
+  .steps div{padding:14px 8px;font-size:.9rem;color:var(--muted)}
+  .steps b{display:block;color:var(--green-900);font-size:.95rem;margin-top:6px}
+  .story-card{background:#fff;border-radius:var(--radius);padding:34px;box-shadow:var(--shadow)}
+  .story-card h3{color:var(--green-900);font-size:1.35rem;margin-bottom:8px}
+  .check{list-style:none;margin-top:14px;display:grid;gap:12px}
+  .check li{display:flex;gap:12px;align-items:flex-start;font-weight:500}
+  .check li::before{content:"✓";flex:none;width:24px;height:24px;border-radius:50%;background:var(--green-700);color:#fff;display:grid;place-items:center;font-size:.8rem;font-weight:700;margin-top:2px}
+
+  /* Vision / promise */
+  .vp{background:var(--cream-2)}
+  .vp-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+  .vp-card{background:#fff;border-radius:var(--radius);padding:36px;box-shadow:var(--shadow)}
+  .vp-card .script{font-size:2.2rem;color:var(--green-700);margin-bottom:8px}
+
+  /* Reasons */
+  .reasons{background:var(--green-900);color:#fff}
+  .reasons h2{color:#fff}
+  .reasons .eyebrow{color:#c8e6a0}
+  .reasons-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:18px;margin-top:40px}
+  .reason{text-align:center;padding:26px 14px;border:1px solid rgba(255,255,255,.14);border-radius:var(--radius);background:rgba(255,255,255,.04)}
+  .reason .icon{width:58px;height:58px;margin:0 auto 14px;border-radius:50%;background:var(--green-700);display:grid;place-items:center;font-size:1.5rem}
+  .reason b{display:block;font-size:1rem;line-height:1.3}
+
+  /* Menu */
+  .menu-head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:26px}
+  .filters{display:flex;gap:10px;flex-wrap:wrap}
+  .chip{border:1.5px solid var(--green-700);background:transparent;color:var(--green-700);padding:8px 18px;border-radius:999px;font-weight:600;cursor:pointer;font:inherit;font-size:.92rem}
+  .chip[aria-pressed="true"]{background:var(--green-700);color:#fff}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:20px}
+  .dish{background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .2s}
+  .dish:hover{transform:translateY(-4px)}
+  .dish img{width:100%;aspect-ratio:4/3;object-fit:cover;background:#eee}
+  .dish-body{padding:16px 18px 18px}
+  .dish-no{font-size:.78rem;font-weight:700;letter-spacing:.12em;color:var(--orange);text-transform:uppercase}
+  .dish h3{font-size:1.05rem;color:var(--green-900);margin:4px 0 10px;line-height:1.3}
+  .pill{display:inline-flex;align-items:center;gap:7px;font-size:.78rem;font-weight:600;color:var(--ink);background:var(--cream);border-radius:999px;padding:4px 11px}
+  .pill i{width:9px;height:9px;border-radius:50%;display:inline-block}
+  .note{font-size:.88rem;color:var(--muted);margin-top:22px}
+
+  /* Visit */
+  .visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:stretch}
+  .info-card{background:#fff;border-radius:var(--radius);padding:32px;box-shadow:var(--shadow)}
+  .info-card h3{color:var(--green-900);margin-bottom:12px;font-size:1.3rem}
+  .info-row{display:flex;gap:12px;margin:12px 0;align-items:flex-start}
+  .info-row .ico{width:36px;height:36px;border-radius:50%;background:var(--green-200);display:grid;place-items:center;flex:none;color:var(--green-700)}
+  .hours{width:100%;border-collapse:collapse;margin-top:6px;font-size:.95rem}
+  .hours td{padding:6px 0;border-bottom:1px dashed #d8e3cc}
+  .hours td:last-child{text-align:right;font-weight:600}
+  .rating{display:inline-flex;align-items:center;gap:8px;background:var(--green-200);border-radius:999px;padding:6px 14px;font-weight:600;color:var(--green-900);font-size:.92rem;margin-top:6px}
+  .map-box{background:linear-gradient(135deg,var(--green-700),var(--green-900));color:#fff;border-radius:var(--radius);padding:34px;display:flex;flex-direction:column;justify-content:space-between;gap:18px;box-shadow:var(--shadow)}
+  .map-box h3{font-size:1.5rem}
+  .map-box p{opacity:.92}
+
+  /* Contact / footer */
+  .connect{display:flex;gap:14px;flex-wrap:wrap;margin-top:6px}
+  footer{background:var(--green-900);color:#d9e8cf;padding:54px 0 0}
+  .foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:36px;padding-bottom:36px}
+  footer h4{color:#fff;font-size:1rem;margin-bottom:12px}
+  footer a{text-decoration:none;color:#d9e8cf}
+  footer a:hover{color:#fff}
+  footer ul{list-style:none;display:grid;gap:8px;font-size:.95rem}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.12);padding:20px 0;text-align:center;font-size:.9rem;background:var(--green-700)}
+  .foot-bottom .script{font-size:1.5rem;color:#fff}
+
+  /* Responsive */
+  @media (max-width:960px){
+    .hero-grid,.story-grid,.vp-grid,.visit-grid{grid-template-columns:1fr}
+    .reasons-grid{grid-template-columns:repeat(2,1fr)}
+    .steps{grid-template-columns:repeat(2,1fr)}
+    .foot-grid{grid-template-columns:1fr 1fr}
+    nav.menu{display:none}
+    nav.menu.open{display:flex;position:absolute;top:72px;left:0;right:0;flex-direction:column;background:var(--cream);padding:20px 22px;border-bottom:1px solid #ddd}
+    .menu-toggle{display:block}
+    .hero-stamp{right:10px}
+  }
+  @media (max-width:560px){
+    section{padding:64px 0}
+    .reasons-grid{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr}
+    .btn-header{display:none}
+  }
+
+  /* v2 additions */
+  .chip.special{border-color:var(--orange);color:var(--orange)}
+  .chip.special[aria-pressed="true"]{background:var(--orange);color:#fff}
+  .dish details{margin-top:12px;border-top:1px dashed #d8e3cc;padding-top:10px}
+  .dish summary{cursor:pointer;font-weight:600;color:var(--green-700);font-size:.92rem;list-style:none}
+  .dish summary::-webkit-details-marker{display:none}
+  .dish summary::after{content:" +";}
+  .dish details[open] summary::after{content:" −"}
+  .dish .ing{margin:10px 0 10px 18px;font-size:.88rem;color:var(--ink)}
+  .dish .ing li{margin:2px 0}
+  table.nut{width:100%;border-collapse:collapse;font-size:.85rem;margin-top:6px}
+  table.nut th,table.nut td{padding:5px 4px;border-bottom:1px solid #e6eddb;text-align:right}
+  table.nut th:first-child,table.nut td:first-child{text-align:left}
+  table.nut th{color:var(--green-900);font-weight:700;font-size:.8rem}
+  .nut-note{font-size:.8rem;color:var(--muted);margin-top:8px}
+  .order-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+  .order-grid img{border-radius:24px;box-shadow:var(--shadow);width:100%}
+  .plan-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:22px 0}
+  .plan{background:#fff;border-radius:var(--radius);padding:20px 16px;text-align:center;box-shadow:var(--shadow)}
+  .plan b{display:block;color:var(--green-900);font-size:1.05rem}
+  .plan span{font-size:.85rem;color:var(--muted)}
+  .wa-btn{background:#25D366;color:#fff}
+  .wa-btn:hover{background:#1ebe5a}
+  .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+  .tags span{background:var(--green-200);color:var(--green-900);border-radius:999px;padding:6px 12px;font-size:.85rem;font-weight:600}
+  @media (max-width:960px){.order-grid{grid-template-columns:1fr}}
+  @media (max-width:560px){.plan-grid{grid-template-columns:1fr}}
+
+  /* ===== Transparent & Ecstatic theme ===== */
+  body{background:#fbf7ea;position:relative;overflow-x:hidden}
+  body::before{content:"";position:fixed;inset:0;z-index:-2;
+    background:
+      radial-gradient(circle at 12% 18%, rgba(255,196,84,.55) 0, transparent 38%),
+      radial-gradient(circle at 88% 14%, rgba(120,220,140,.55) 0, transparent 40%),
+      radial-gradient(circle at 70% 78%, rgba(255,120,150,.40) 0, transparent 42%),
+      radial-gradient(circle at 18% 88%, rgba(110,200,255,.40) 0, transparent 40%),
+      linear-gradient(160deg,#fff9e6,#eefbe9 55%,#fdf0f6);
+    animation:drift 18s ease-in-out infinite alternate}
+  @keyframes drift{0%{transform:translate3d(0,0,0) scale(1)}100%{transform:translate3d(-2%,2%,0) scale(1.06)}}
+  .sparkles{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+  .sparkles i{position:absolute;display:block;width:14px;height:14px;border-radius:50%;
+    background:radial-gradient(circle,#fff 0 25%,rgba(255,255,255,0) 70%);opacity:.8;animation:float 9s ease-in-out infinite}
+  .sparkles i:nth-child(2n){width:22px;height:22px;animation-duration:12s;background:radial-gradient(circle,#ffe39a 0 30%,rgba(255,227,154,0) 70%)}
+  .sparkles i:nth-child(3n){animation-duration:7s;background:radial-gradient(circle,#bff5c8 0 30%,rgba(191,245,200,0) 70%)}
+  @keyframes float{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-28px) scale(1.15)}}
+
+  /* Transparent header */
+  header.top{background:rgba(255,255,255,.35)!important;backdrop-filter:blur(14px) saturate(1.4);-webkit-backdrop-filter:blur(14px) saturate(1.4);border-bottom:1px solid rgba(255,255,255,.55)!important;box-shadow:0 6px 24px rgba(15,61,31,.06)}
+  nav.menu a{position:relative;padding:4px 2px}
+  nav.menu a::after{content:"";position:absolute;left:0;bottom:-4px;height:3px;width:0;border-radius:3px;background:linear-gradient(90deg,#ffb347,#ff6f91,#5ad08a);transition:width .3s}
+  nav.menu a:hover::after{width:100%}
+  .btn{transition:transform .2s,box-shadow .3s,background .3s}
+  .btn:hover{box-shadow:0 10px 24px rgba(31,90,42,.25)}
+  .btn-primary{background:linear-gradient(135deg,#2f7d3c,#1f5a2a)}
+
+  /* Glass cards */
+  .story-card,.vp-card,.info-card,.dish,.plan,.rush li,.choose,.hero-photo img,.order-grid img,.map-box{
+    background:rgba(255,255,255,.42)!important;
+    backdrop-filter:blur(16px) saturate(1.5);-webkit-backdrop-filter:blur(16px) saturate(1.5);
+    border:1px solid rgba(255,255,255,.7);
+    box-shadow:0 12px 40px rgba(31,90,42,.12), inset 0 1px 0 rgba(255,255,255,.7)}
+  .choose{background:rgba(223,234,210,.45)!important}
+  .map-box{background:linear-gradient(135deg,rgba(47,125,60,.82),rgba(15,61,31,.86))!important;color:#fff}
+  .dish{border-radius:22px}
+  .dish:hover{transform:translateY(-8px) rotate(-.4deg);box-shadow:0 22px 50px rgba(31,90,42,.22)}
+  .dish img{transition:transform .6s}
+  .dish:hover img{transform:scale(1.07)}
+  .plan{transition:transform .3s}
+  .plan:hover{transform:translateY(-6px) scale(1.03)}
+  .reason{background:rgba(255,255,255,.08)!important;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);transition:transform .3s,background .3s}
+  .reason:hover{transform:translateY(-6px);background:rgba(255,255,255,.16)!important}
+  .reason .icon{transition:transform .5s}
+  .reason:hover .icon{transform:rotate(360deg) scale(1.1)}
+  .hero-photo img{transition:transform .6s}
+  .hero-photo:hover img{transform:scale(1.02) rotate(-.6deg)}
+
+  /* Ecstatic accents */
+  h1,h2{background:linear-gradient(90deg,#1f5a2a,#2f9a4a 55%,#e8702a);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero h1{background:linear-gradient(90deg,#0f3d1f,#2f9a4a 60%,#ff8a3d);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .script-line,.script{background:linear-gradient(90deg,#2f9a4a,#ff6f91);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .eyebrow{background:linear-gradient(90deg,#ff8a3d,#ff5c8a);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:800}
+  .chip{background:rgba(255,255,255,.5);backdrop-filter:blur(8px);transition:transform .2s,background .3s}
+  .chip:hover{transform:translateY(-2px) scale(1.04)}
+  .chip[aria-pressed="true"]{background:linear-gradient(135deg,#2f7d3c,#5ad08a)!important;color:#fff;box-shadow:0 8px 20px rgba(47,125,60,.35)}
+  .hero-band{background:linear-gradient(90deg,#0f3d1f,#1f5a2a,#2f9a4a,#1f5a2a,#0f3d1f);background-size:200% 100%;animation:shine 8s linear infinite;color:#fff}
+  @keyframes shine{0%{background-position:0% 0}100%{background-position:200% 0}}
+  .hero-stamp{background:linear-gradient(135deg,#ff8a3d,#ff5c8a)!important;animation:wobble 4s ease-in-out infinite}
+  @keyframes wobble{0%,100%{transform:rotate(-3deg) scale(1)}50%{transform:rotate(3deg) scale(1.06)}}
+  .hero .btn-primary{animation:pulse 2.6s ease-in-out infinite}
+  @keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(47,125,60,.45)}50%{box-shadow:0 0 0 14px rgba(47,125,60,0)}}
+  .check li::before{background:linear-gradient(135deg,#5ad08a,#2f7d3c)}
+  .badge-dot{background:rgba(255,255,255,.7)!important;backdrop-filter:blur(6px);transition:transform .3s}
+  .hero-badges div:hover .badge-dot{transform:scale(1.15) rotate(10deg)}
+  footer{background:linear-gradient(160deg,rgba(15,61,31,.96),rgba(31,90,42,.96))}
+  .foot-bottom{background:linear-gradient(90deg,#e8702a,#ff5c8a,#8e6cf0)!important}
+
+  /* Scroll reveal */
+  .reveal{opacity:0;transform:translateY(34px) scale(.98);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+  .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+  .vp{background:transparent!important}
+  .vp-card{background:rgba(255,255,255,.5)!important}
+  .hero-stamp .script{background:none!important;-webkit-text-fill-color:#fff;color:#fff;text-shadow:0 2px 8px rgba(0,0,0,.2)}
+  .hero-stamp .script span{-webkit-text-fill-color:#fff7c2;color:#fff7c2}
+  .info-card h3,.story-card h3,.vp-card .script{background:none!important;-webkit-text-fill-color:initial}
+</style>
+</head>
+<body>
+<div class="sparkles" aria-hidden="true"><i style="left:5%;top:12%;animation-delay:0s"></i><i style="left:18%;top:70%;animation-delay:2s"></i><i style="left:33%;top:35%;animation-delay:4s"></i><i style="left:47%;top:8%;animation-delay:1s"></i><i style="left:61%;top:62%;animation-delay:3s"></i><i style="left:74%;top:25%;animation-delay:5s"></i><i style="left:86%;top:80%;animation-delay:2.5s"></i><i style="left:93%;top:44%;animation-delay:6s"></i><i style="left:27%;top:92%;animation-delay:1.5s"></i><i style="left:55%;top:88%;animation-delay:4.5s"></i></div>
+
+<header class="top">
+  <div class="wrap top-inner">
+    <a class="brand" href="#top" aria-label="W8 a Min home">
+      <img src="assets/logo.png" alt="W8 a Min logo">
+    </a>
+    <nav class="menu" id="menu">
+      <a href="#story">Our Story</a>
+      <a href="#promise">Vision</a>
+      <a href="#why">Why Us</a>
+      <a href="#menu-list">Menu</a>
+      <a href="#order">Order</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <div style="display:flex;gap:12px;align-items:center">
+      <a class="btn btn-primary btn-header" href="#visit">Find Us</a>
+      <button class="menu-toggle" aria-label="Open menu" onclick="document.getElementById('menu').classList.toggle('open')">☰</button>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top" style="padding-bottom:0">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>W8 a Min…</h1>
+      <div class="script-line script">Your body will thank you.</div>
+      <p class="tag">Good food. Real ingredients. Better you.</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="#menu-list">See the Menu</a>
+        <a class="btn btn-ghost" href="#visit">Visit Us in Edappally</a>
+      </div>
+      <div class="hero-badges">
+        <div><span class="badge-dot">🌿</span>Fresh Ingredients</div>
+        <div><span class="badge-dot">🥗</span>Balanced Nutrition</div>
+        <div><span class="badge-dot">💚</span>Made with Love</div>
+      </div>
+    </div>
+    <div class="hero-photo reveal">
+      <img src="assets/hero.jpg" alt="A W8 a Min salad bowl with grilled chicken, tomatoes, feta, chickpeas and fresh greens">
+      <div class="hero-stamp">
+        <div class="script">Eat well.<br><span>Live well.</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-band">One minute today, a healthier tomorrow</div>
+</section>
+
+<!-- STORY -->
+<section id="story">
+  <div class="wrap story-grid">
+    <div>
+      <span class="eyebrow">Our Story</span>
+      <h2>Rushing through life, skipping health</h2>
+      <p class="lead">In today's world, people are constantly rushing.</p>
+      <ul class="rush">
+        <li>Rushing to work.</li>
+        <li>Rushing to meetings.</li>
+        <li>Rushing through meals.</li>
+      </ul>
+      <p><b>Somewhere in that rush, health is the first thing people sacrifice.</b></p>
+      <div class="choose">
+        <p>Choosing a burger takes a minute.</p>
+        <p>Choosing a packet of chips takes a minute.</p>
+        <p>Choosing a sugary drink takes a minute.</p>
+      </div>
+      <p>And slowly, those minutes become <b>years of unhealthy choices.</b></p>
+      <div class="leaf-divider">🌱</div>
+      <p>W8 a Min was born from one simple idea:</p>
+      <div class="quote">“Before you eat, W8 a Min.”</div>
+      <div class="steps">
+        <div>🕒<b>Take one minute.</b></div>
+        <div>🧠<b>Think about your body.</b></div>
+        <div>❤️<b>Think about your health.</b></div>
+        <div>🌱<b>Think about your future.</b></div>
+      </div>
+    </div>
+    <div>
+      <div class="story-card reveal">
+        <span class="eyebrow">The Idea</span>
+        <h3>Stop for one minute. Choose better.</h3>
+        <p class="lead" style="margin-top:8px">A fresh salad made with real ingredients, prepared with care, so that a healthy choice is also the easy one.</p>
+        <ul class="check">
+          <li>Fresh, real ingredients</li>
+          <li>Prepared fresh, every order</li>
+          <li>Veg, egg and non-veg options</li>
+          <li>Made in Kochi, for Kochi</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VISION & PROMISE -->
+<section class="vp" id="promise">
+  <div class="wrap">
+    <div class="vp-grid">
+      <div class="vp-card reveal">
+        <span class="eyebrow">Our Vision</span>
+        <div class="script">Our Vision</div>
+        <p class="lead" style="max-width:none">To inspire a healthier community by making nutritious, fresh and delicious salads everyone's first choice, every single day.</p>
+      </div>
+      <div class="vp-card reveal">
+        <span class="eyebrow">Our Promise</span>
+        <div class="script">Our Promise</div>
+        <p class="lead" style="max-width:none">We promise to serve food that is:</p>
+        <ul class="check">
+          <li>Fresh &amp; Clean</li>
+          <li>Nutritionally Balanced</li>
+          <li>Made with Quality Ingredients</li>
+          <li>Prepared with Love</li>
+          <li>Good for You &amp; Good for the Planet</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="reasons" id="why">
+  <div class="wrap" style="text-align:center">
+    <span class="eyebrow">Why W8 a Min</span>
+    <h2>5 Reasons to choose W8 a Min</h2>
+    <div class="reasons-grid reveal">
+      <div class="reason"><div class="icon">🌿</div><b>100% Fresh Ingredients</b></div>
+      <div class="reason"><div class="icon">🥣</div><b>Balanced Meals for Your Body</b></div>
+      <div class="reason"><div class="icon">♡</div><b>No Artificial Ingredients</b></div>
+      <div class="reason"><div class="icon">🌱</div><b>Made with Love, Just for You</b></div>
+      <div class="reason"><div class="icon">🌍</div><b>Good for You, Good for the Planet</b></div>
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section id="menu-list">
+  <div class="wrap">
+    <div class="menu-head">
+      <div>
+        <span class="eyebrow">Our Menu</span>
+        <h2>Salads, desserts &amp; drinks</h2>
+        <p class="lead">Filter by what you eat. Tap any dish to see its ingredients and nutrition for a mini and a normal bowl.</p>
+      </div>
+      <div class="filters" role="group" aria-label="Filter menu">
+        <button class="chip" data-filter="ALL" aria-pressed="true">All</button>
+        <button class="chip" data-filter="VEG" aria-pressed="false">Veg</button>
+        <button class="chip" data-filter="NON_VEG" aria-pressed="false">Non-Veg</button>
+        <button class="chip" data-filter="EGG" aria-pressed="false">Egg</button>
+        <button class="chip special" data-filter="SPECIAL" aria-pressed="false">Onam &amp; Desserts</button>
+      </div>
+    </div>
+    <div class="grid" id="grid"></div>
+    <p class="note">Nutrition values are estimates calculated from the listed ingredients and typical portions. A mini bowl is about 60% of a normal bowl. Actual values vary with recipe and portion. Ask our team for details.</p>
+  </div>
+</section>
+
+<!-- ORDER & SUBSCRIPTIONS -->
+<section id="order">
+  <div class="wrap order-grid">
+    <div>
+      <span class="eyebrow">Order &amp; Subscribe</span>
+      <h2>Healthy salads, delivered</h2>
+      <p class="lead">Veg, non-veg and fruit salad menus, oats meals, sandwiches, protein shakes and juices, wellness boosters and healthy desserts.</p>
+      <div class="plan-grid reveal">
+        <div class="plan"><b>Individual</b><span>One-time orders</span></div>
+        <div class="plan"><b>Weekly</b><span>Subscription</span></div>
+        <div class="plan"><b>Monthly</b><span>Subscription</span></div>
+      </div>
+      <div class="tags">
+        <span>Subscriptions available</span>
+        <span>Delivery available</span>
+        <span>Takeaway &amp; dine-in</span>
+      </div>
+      <div class="connect" style="margin-top:26px">
+        <a class="btn wa-btn" href="https://wa.me/919207767707" target="_blank" rel="noopener">Order on WhatsApp</a>
+        <a class="btn btn-ghost" href="tel:+919207767707">Call +91 92077 67707</a>
+      </div>
+    </div>
+    <div>
+      <img src="assets/specials/poster.jpg" alt="W8 A Min Healthy Salads poster: subscriptions available, delivery available, order now on WhatsApp">
+    </div>
+  </div>
+</section>
+
+<!-- VISIT -->
+<section id="visit" class="vp">
+  <div class="wrap">
+    <span class="eyebrow">Visit Us</span>
+    <h2>Find W8 a Min</h2><p class="lead">Our kitchen is at Thoppil, Edappally, and we also serve Thrikkakara.</p>
+    <div class="visit-grid" style="margin-top:26px">
+      <div class="info-card reveal">
+        <h3>W8 A Min Salads, Kochi</h3>
+        <span class="rating">★ 5.0 · 27 reviews on Google</span>
+        <div class="info-row">
+          <div class="ico">📍</div>
+          <div>Malamel Rd, Thoppil, Edappally<br>Kochi, Kerala 682021, India</div>
+        </div>
+        <div class="info-row">
+          <div class="ico">📞</div>
+          <div><a href="tel:+919207767707">+91 92077 67707</a></div>
+        </div>
+        <div class="info-row">
+          <div class="ico">🕒</div>
+          <table class="hours" aria-label="Opening hours">
+            <tr><td>Monday – Saturday</td><td>11:00 AM – 8:30 PM</td></tr>
+            <tr><td>Sunday</td><td>Closed</td></tr>
+          </table>
+        </div>
+        <div class="connect">
+          <a class="btn btn-primary" href="https://www.google.com/maps/search/?api=1&query=W8+A+Min+Salads+Kochi" target="_blank" rel="noopener">Get Directions</a>
+          <a class="btn btn-ghost" href="tel:+919207767707">Call Us</a>
+        </div>
+      </div>
+      <div class="map-box reveal">
+        <div>
+          <h3>Takeaway, dine-in &amp; home delivery</h3>
+          <p style="margin-top:10px">Pick up a fresh salad on your way, or enjoy it in. Home delivery is available in nearby areas.</p>
+        </div>
+        <p style="font-size:.9rem">Open the shop in Google Maps with the Get Directions button.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap foot-grid">
+    <div>
+      <img src="assets/logo.png" alt="W8 a Min" style="height:78px;width:auto;margin-bottom:14px;background:#fff;border-radius:14px;padding:6px">
+      <p>Good food. Real ingredients. Better you.</p>
+    </div>
+    <div>
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="#story">Our Story</a></li>
+        <li><a href="#promise">Vision &amp; Promise</a></li>
+        <li><a href="#why">Why Us</a></li>
+        <li><a href="#menu-list">Menu</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Connect</h4>
+      <ul>
+        <li><a href="tel:+919207767707">+91 92077 67707</a></li>
+        <li><a href="https://www.instagram.com/w8min.salads" target="_blank" rel="noopener">Instagram @w8min.salads</a></li>
+        <li><a href="https://www.google.com/maps/search/?api=1&query=W8+A+Min+Salads+Kochi" target="_blank" rel="noopener">Find us on Google Maps</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <div class="script">W8 a Min Today. A Healthier You Forever.</div>
+    <div style="margin-top:6px;opacity:.85">© <span id="yr"></span> W8 A Min Salads, Kochi</div>
+  </div>
+</footer>
+
+<script>
+  const MENU = [{"n": 1, "name": "Zesty Zoodle Salad", "label": "Non-Veg", "cat": "salad", "img": "assets/salads/salad_01.jpg", "ingredients": ["Zucchini noodles (zoodles)", "Shredded grilled chicken", "Cherry tomatoes", "Sweet corn", "Red bell pepper", "Red onion rings", "Fresh coriander", "Fresh basil", "Chilli flakes", "Lemon-olive oil dressing"], "normal": {"kcal": 284, "protein": 28.3, "carbs": 19.0, "fat": 11.2, "fibre": 3.5, "grams": 299}, "mini": {"kcal": 171, "protein": 17.0, "carbs": 11.4, "fat": 6.7, "fibre": 2.1, "grams": 179}}, {"n": 2, "name": "Rainbow Slaw Salad", "label": "Non-Veg", "cat": "salad", "img": "assets/salads/salad_02.jpg", "ingredients": ["Purple cabbage", "Green cabbage", "Carrot julienne", "Shredded chicken", "Roasted cashews", "Red onion rings", "Fresh coriander", "Sesame soy dressing"], "normal": {"kcal": 271, "protein": 29.3, "carbs": 17.0, "fat": 9.7, "fibre": 4.0, "grams": 248}, "mini": {"kcal": 162, "protein": 17.6, "carbs": 10.2, "fat": 5.8, "fibre": 2.4, "grams": 149}}, {"n": 3, "name": "Pasta Primavera Salad", "label": "Non-Veg", "cat": "salad", "img": "assets/salads/salad_03.jpg", "ingredients": ["Tri-colour fusilli pasta", "Boiled eggs (halved)", "Shredded chicken", "Cherry tomatoes (red and yellow)", "Yellow and red bell peppers", "Pumpkin seeds", "Red onion rings", "Fresh basil", "Green basil herb dressing"], "normal": {"kcal": 429, "protein": 37.9, "carbs": 23.4, "fat": 20.4, "fibre": 3.3, "grams": 321}, "mini": {"kcal": 257, "protein": 22.7, "carbs": 14.1, "fat": 12.2, "fibre": 2.0, "grams": 193}}, {"n": 4, "name": "Nutty Orchard Salad", "label": "Non-Veg", "cat": "salad", "img": "assets/salads/salad_04.jpg", "ingredients": ["Romaine lettuce", "Green apple slices", "Grilled chicken cubes", "Pomegranate seeds", "Toasted slivered almonds", "Red onion rings", "Fresh basil", "Creamy dressing"], "normal": {"kcal": 284, "protein": 28.9, "carbs": 19.6, "fat": 10.7, "fibre": 4.4, "grams": 253}, "mini": {"kcal": 170, "protein": 17.3, "carbs": 11.7, "fat": 6.4, "fibre": 2.7, "grams": 152}}, {"n": 5, "name": "Classic Greek Salad", "label": "Non-Veg", "cat": "salad", "img": "assets/salads/salad_05.jpg", "ingredients": ["Couscous", "Grilled chicken cubes", "Cucumber", "Cherry tomatoes", "Yellow and red bell peppers", "Feta cheese", "Kalamata olives", "Oregano", "Fresh mint", "Olive oil and lemon dressing"], "normal": {"kcal": 392, "protein": 32.8, "carbs": 23.1, "fat": 18.4, "fibre": 3.1, "grams": 336}, "mini": {"kcal": 235, "protein": 19.7, "carbs": 13.9, "fat": 11.1, "fibre": 1.8, "grams": 202}}, {"n": 6, "name": "Shredded Sunrise Salad", "label": "Non-Veg", "cat": "salad", "img": "assets/salads/salad_06.jpg", "ingredients": ["Lettuce", "Shredded chicken", "Red cabbage", "Carrot julienne", "Boiled egg halves", "Sweet corn", "Microgreens", "Honey mustard dressing"], "normal": {"kcal": 349, "protein": 35.5, "carbs": 27.8, "fat": 11.0, "fibre": 4.4, "grams": 350}, "mini": {"kcal": 209, "protein": 21.3, "carbs": 16.7, "fat": 6.6, "fibre": 2.7, "grams": 210}}, {"n": 7, "name": "Garden Protein Pop Salad", "label": "Veg", "cat": "salad", "img": "assets/salads/salad_07.jpg", "ingredients": ["Chickpeas", "Green peas", "Mung bean sprouts", "Red cabbage", "Carrot julienne", "Cucumber", "Tomato", "Red bell pepper", "Pumpkin seeds", "Fresh mint", "Lemon herb dressing"], "normal": {"kcal": 358, "protein": 16.0, "carbs": 46.9, "fat": 13.5, "fibre": 15.5, "grams": 396}, "mini": {"kcal": 215, "protein": 9.6, "carbs": 28.1, "fat": 8.1, "fibre": 9.3, "grams": 238}}, {"n": 8, "name": "Nutra Zen Bowl", "label": "Veg", "cat": "salad", "img": "assets/salads/salad_08.jpg", "ingredients": ["Broccoli florets", "Kale", "Carrot ribbons", "Dried cranberries", "Raisins", "Walnuts", "Almonds", "Flaxseeds", "Fresh mint", "Dark balsamic dressing"], "normal": {"kcal": 399, "protein": 9.4, "carbs": 42.3, "fat": 25.4, "fibre": 9.0, "grams": 209}, "mini": {"kcal": 239, "protein": 5.6, "carbs": 25.4, "fat": 15.2, "fibre": 5.4, "grams": 125}}, {"n": 9, "name": "Tropical Fusion Salad", "label": "Egg / Veg", "cat": "salad", "img": "assets/salads/salad_09.jpg", "ingredients": ["Lettuce", "Cucumber ribbons", "Sweet corn", "Red and yellow bell peppers", "Sunflower seeds", "Egg strips (thin omelette)", "Mango passion fruit vinaigrette"], "normal": {"kcal": 233, "protein": 8.6, "carbs": 18.6, "fat": 15.6, "fibre": 3.5, "grams": 223}, "mini": {"kcal": 140, "protein": 5.2, "carbs": 11.2, "fat": 9.3, "fibre": 2.1, "grams": 134}}, {"n": 10, "name": "Velvet Steam Salad", "label": "Veg", "cat": "salad", "img": "assets/salads/salad_10.jpg", "ingredients": ["Broccoli florets", "Snow peas", "Green peas", "Purple cabbage", "Zucchini ribbons", "Sesame seeds", "Fresh basil", "Light citrus herb vinaigrette"], "normal": {"kcal": 192, "protein": 7.4, "carbs": 20.2, "fat": 10.4, "fibre": 7.5, "grams": 253}, "mini": {"kcal": 115, "protein": 4.5, "carbs": 12.1, "fat": 6.2, "fibre": 4.5, "grams": 152}}, {"n": 11, "name": "Rainbow Bistro Salad", "label": "Veg", "cat": "salad", "img": "assets/salads/salad_11.jpg", "ingredients": ["Lettuce", "Cherry tomatoes (red and yellow)", "Sweet corn", "Radish slices", "Carrot julienne", "Red bell pepper julienne", "Purple cabbage", "Chives", "Citrus herb vinaigrette"], "normal": {"kcal": 180, "protein": 4.4, "carbs": 25.8, "fat": 8.4, "fibre": 6.0, "grams": 320}, "mini": {"kcal": 108, "protein": 2.7, "carbs": 15.5, "fat": 5.0, "fibre": 3.6, "grams": 192}}, {"n": 12, "name": "Savory Strips Salad", "label": "Non-Veg", "cat": "salad", "img": "assets/salads/salad_12.jpg", "ingredients": ["Lettuce", "Grilled chicken strips", "Carrot ribbons", "Yellow and red bell pepper strips", "Cherry tomatoes", "Alfalfa sprouts", "Lemon herb dressing"], "normal": {"kcal": 252, "protein": 27.5, "carbs": 12.0, "fat": 10.6, "fibre": 3.7, "grams": 295}, "mini": {"kcal": 151, "protein": 16.5, "carbs": 7.2, "fat": 6.3, "fibre": 2.2, "grams": 177}}, {"n": 13, "name": "Verdant Bowl", "label": "Veg", "cat": "salad", "img": "assets/salads/salad_13.jpg", "ingredients": ["Kale", "Spinach", "Asparagus", "Green peas", "Green apple slices", "Zucchini ribbons", "Pumpkin seeds", "Fresh mint", "Green herb dressing"], "normal": {"kcal": 216, "protein": 8.7, "carbs": 22.8, "fat": 12.0, "fibre": 7.6, "grams": 266}, "mini": {"kcal": 130, "protein": 5.2, "carbs": 13.7, "fat": 7.2, "fibre": 4.5, "grams": 160}}, {"n": 14, "name": "Golden Glow Salad", "label": "Non-Veg", "cat": "salad", "img": "assets/salads/salad_14.jpg", "ingredients": ["Spinach", "Lettuce", "Boiled egg halves", "Carrot julienne", "Red bell pepper", "Sweet corn", "Sunflower seeds", "Chives", "Golden mustard dressing"], "normal": {"kcal": 270, "protein": 12.4, "carbs": 30.5, "fat": 12.3, "fibre": 5.3, "grams": 293}, "mini": {"kcal": 162, "protein": 7.5, "carbs": 18.3, "fat": 7.4, "fibre": 3.2, "grams": 176}}, {"n": 15, "name": "Green Fuel Pocket", "label": "Veg", "cat": "salad", "img": "assets/salads/salad_15.jpg", "ingredients": ["Whole wheat tortilla", "Broccoli florets", "Zucchini slices", "Cucumber", "Carrot sticks", "Red bell pepper", "Sweet corn", "Flaxseeds", "Creamy herb yogurt dressing"], "normal": {"kcal": 347, "protein": 11.8, "carbs": 56.9, "fat": 9.1, "fibre": 10.5, "grams": 361}, "mini": {"kcal": 208, "protein": 7.1, "carbs": 34.1, "fat": 5.4, "fibre": 6.3, "grams": 217}}, {"n": 16, "name": "Protein Punch Salad", "label": "Egg / Veg", "cat": "salad", "img": "assets/salads/salad_16.jpg", "ingredients": ["Mung beans (green gram)", "Chickpeas", "Walnuts", "Almonds", "Dried cranberries", "Boiled egg wedges", "Alfalfa sprouts", "Creamy herb dressing"], "normal": {"kcal": 470, "protein": 21.1, "carbs": 46.3, "fat": 24.6, "fibre": 12.0, "grams": 255}, "mini": {"kcal": 282, "protein": 12.7, "carbs": 27.8, "fat": 14.7, "fibre": 7.2, "grams": 153}}, {"n": 17, "name": "Sunset Cob", "label": "Non-Veg", "cat": "salad", "img": "assets/salads/salad_17.jpg", "ingredients": ["Lettuce", "Grilled chicken cubes", "Cherry tomatoes", "Carrot cubes", "Black olives", "Crumbled feta cheese", "Honey citrus vinaigrette"], "normal": {"kcal": 310, "protein": 30.7, "carbs": 17.0, "fat": 12.7, "fibre": 2.7, "grams": 275}, "mini": {"kcal": 186, "protein": 18.4, "carbs": 10.2, "fat": 7.6, "fibre": 1.6, "grams": 165}}, {"n": 18, "name": "Detox Green", "label": "Non-Veg", "cat": "salad", "img": "assets/salads/salad_18.jpg", "ingredients": ["Broccoli florets", "Green beans", "Zucchini ribbons", "Shredded chicken", "Toasted almonds", "Fresh mint", "Romaine lettuce", "Green lemon herb dressing"], "normal": {"kcal": 307, "protein": 30.7, "carbs": 13.6, "fat": 15.6, "fibre": 5.1, "grams": 298}, "mini": {"kcal": 184, "protein": 18.4, "carbs": 8.2, "fat": 9.4, "fibre": 3.1, "grams": 179}}, {"n": 19, "name": "The Forest Forager", "label": "Veg", "cat": "salad", "img": "assets/salads/salad_19.jpg", "ingredients": ["Kale", "Farro (or barley)", "Roasted sweet potato cubes", "Sautéed mushrooms", "Walnuts", "Pumpkin seeds", "Balsamic dressing"], "normal": {"kcal": 378, "protein": 11.5, "carbs": 38.8, "fat": 22.0, "fibre": 7.4, "grams": 228}, "mini": {"kcal": 227, "protein": 6.9, "carbs": 23.3, "fat": 13.2, "fibre": 4.4, "grams": 137}}, {"n": 20, "name": "Countryside Cube", "label": "Veg", "cat": "salad", "img": "assets/salads/salad_20.jpg", "ingredients": ["Spinach", "Lettuce", "Chickpeas", "Beetroot julienne", "Carrot julienne", "Sweet corn", "Yellow bell pepper", "Flaxseeds", "Honey lemon vinaigrette"], "normal": {"kcal": 287, "protein": 11.2, "carbs": 48.8, "fat": 6.9, "fibre": 11.6, "grams": 326}, "mini": {"kcal": 172, "protein": 6.7, "carbs": 29.3, "fat": 4.1, "fibre": 7.0, "grams": 196}}, {"n": 21, "name": "Rustica Beef Toss", "label": "Non-Veg", "cat": "salad", "img": "assets/salads/salad_21.jpg", "ingredients": ["Arugula (rocket)", "Red cabbage", "Grilled beef slices", "Cherry tomatoes", "Red onion rings", "Carrot and bell pepper strips", "Pumpkin seeds", "Balsamic soy glaze"], "normal": {"kcal": 361, "protein": 25.5, "carbs": 12.7, "fat": 23.6, "fibre": 3.9, "grams": 278}, "mini": {"kcal": 217, "protein": 15.3, "carbs": 7.6, "fat": 14.1, "fibre": 2.4, "grams": 167}}, {"n": 22, "name": "Citrus Herb Grill", "label": "Non-Veg", "cat": "salad", "img": "assets/salads/salad_22.jpg", "ingredients": ["Spinach", "Lettuce", "Grilled herbed chicken", "Orange segments", "Red onion rings", "Fresh mint", "Pine nuts", "Orange herb dressing"], "normal": {"kcal": 276, "protein": 27.7, "carbs": 11.6, "fat": 13.8, "fibre": 2.9, "grams": 238}, "mini": {"kcal": 166, "protein": 16.6, "carbs": 7.0, "fat": 8.3, "fibre": 1.7, "grams": 143}}, {"n": 23, "name": "Teriyaki Beef Crunch", "label": "Non-Veg", "cat": "salad", "img": "assets/salads/salad_23.jpg", "ingredients": ["Bok choy", "Snow peas", "Napa cabbage", "Radish slices", "Teriyaki beef strips", "Sesame seeds", "Teriyaki dressing"], "normal": {"kcal": 299, "protein": 25.3, "carbs": 15.0, "fat": 14.8, "fibre": 3.7, "grams": 245}, "mini": {"kcal": 180, "protein": 15.2, "carbs": 9.0, "fat": 8.9, "fibre": 2.2, "grams": 147}}, {"n": 24, "name": "Smoky BBQ Harvest", "label": "Non-Veg", "cat": "salad", "img": "assets/salads/salad_24.jpg", "ingredients": ["Kale", "Grilled chicken slices", "Roasted sweet potato cubes", "Sweet corn", "Pumpkin seeds", "Smoky BBQ glaze"], "normal": {"kcal": 361, "protein": 31.5, "carbs": 27.9, "fat": 15.1, "fibre": 4.7, "grams": 243}, "mini": {"kcal": 217, "protein": 18.9, "carbs": 16.7, "fat": 9.1, "fibre": 2.8, "grams": 146}}, {"n": 25, "name": "Coastal Catch Bowl", "label": "Non-Veg", "cat": "salad", "img": "assets/salads/salad_25.jpg", "ingredients": ["White fish fillet", "Red cabbage", "Lettuce", "Cherry tomatoes", "Cucumber slices", "Fresh dill", "Lemon dill dressing"], "normal": {"kcal": 183, "protein": 18.0, "carbs": 8.2, "fat": 9.5, "fibre": 2.4, "grams": 268}, "mini": {"kcal": 110, "protein": 10.8, "carbs": 4.9, "fat": 5.7, "fibre": 1.4, "grams": 161}}, {"n": 26, "name": "Sunny Niçoise", "label": "Non-Veg / Egg", "cat": "salad", "img": "assets/salads/salad_26.jpg", "ingredients": ["Lettuce", "Boiled egg halves", "Boiled potato slices", "Green beans", "Cherry tomatoes", "Fresh parsley", "Mustard vinaigrette"], "normal": {"kcal": 205, "protein": 9.9, "carbs": 25.4, "fat": 7.5, "fibre": 3.9, "grams": 273}, "mini": {"kcal": 123, "protein": 5.9, "carbs": 15.3, "fat": 4.5, "fibre": 2.3, "grams": 164}}, {"n": 27, "name": "Zesty Ocean Mist", "label": "Non-Veg", "cat": "salad", "img": "assets/salads/salad_27.jpg", "ingredients": ["Arugula", "Pan-seared white fish fillets", "Zucchini ribbons", "Carrot ribbons", "Cucumber slices", "Yellow bell pepper strips", "Capers", "Lemon caper dressing"], "normal": {"kcal": 202, "protein": 18.5, "carbs": 11.5, "fat": 9.8, "fibre": 3.2, "grams": 290}, "mini": {"kcal": 121, "protein": 11.1, "carbs": 6.9, "fat": 5.9, "fibre": 1.9, "grams": 174}}, {"n": 28, "name": "Bistro Egg Benedict Salad", "label": "Non-Veg / Egg", "cat": "salad", "img": "assets/salads/salad_28.jpg", "ingredients": ["Spinach", "Lettuce", "Green asparagus", "Poached eggs", "Cherry tomatoes", "Pumpkin seeds", "Chives", "Hollandaise-style yellow sauce"], "normal": {"kcal": 258, "protein": 12.2, "carbs": 8.9, "fat": 20.4, "fibre": 3.4, "grams": 253}, "mini": {"kcal": 155, "protein": 7.3, "carbs": 5.4, "fat": 12.2, "fibre": 2.0, "grams": 152}}, {"n": 29, "name": "The Crimson Crunch", "label": "Veg", "cat": "salad", "img": "assets/salads/salad_29.jpg", "ingredients": ["Beetroot", "Carrot", "Red cabbage", "Spinach", "Sunflower seeds", "Fresh mint", "Light vinaigrette"], "normal": {"kcal": 166, "protein": 4.2, "carbs": 14.0, "fat": 11.6, "fibre": 4.7, "grams": 176}, "mini": {"kcal": 99, "protein": 2.5, "carbs": 8.4, "fat": 7.0, "fibre": 2.8, "grams": 106}}, {"n": 30, "name": "Mediterranean Mint", "label": "Veg", "cat": "salad", "img": "assets/salads/salad_30.jpg", "ingredients": ["Chickpeas", "Cucumber", "Cherry tomatoes", "Red onion rings", "Pumpkin seeds", "Fresh parsley", "Fresh mint", "Lemon mint vinaigrette"], "normal": {"kcal": 233, "protein": 8.9, "carbs": 23.3, "fat": 12.9, "fibre": 6.2, "grams": 194}, "mini": {"kcal": 140, "protein": 5.4, "carbs": 14.0, "fat": 7.7, "fibre": 3.7, "grams": 116}}, {"n": 31, "name": "Autumn Orchard", "label": "Veg", "cat": "salad", "img": "assets/salads/salad_31.jpg", "ingredients": ["Spinach", "Red apple slices", "Green apple slices", "Pear slices", "Walnuts", "Celery", "Sunflower seeds", "Honey cider dressing"], "normal": {"kcal": 301, "protein": 8.1, "carbs": 35.0, "fat": 16.0, "fibre": 8.3, "grams": 263}, "mini": {"kcal": 180, "protein": 4.8, "carbs": 21.0, "fat": 9.6, "fibre": 5.0, "grams": 158}}, {"n": 32, "name": "Golden Kernel Bowl", "label": "Veg", "cat": "salad", "img": "assets/salads/salad_32.jpg", "ingredients": ["Lettuce", "Sweet corn", "Avocado cubes", "Cherry tomatoes", "Fresh coriander", "Flaxseeds", "Lime honey dressing"], "normal": {"kcal": 210, "protein": 4.9, "carbs": 26.9, "fat": 10.9, "fibre": 6.7, "grams": 209}, "mini": {"kcal": 126, "protein": 2.9, "carbs": 16.1, "fat": 6.6, "fibre": 4.0, "grams": 125}}, {"n": 33, "name": "Sweet Potato Zen", "label": "Veg", "cat": "salad", "img": "assets/salads/salad_33.jpg", "ingredients": ["Kale", "Roasted sweet potato cubes", "Cherry tomatoes", "Dried cranberries", "Raisins", "Pumpkin seeds", "Honey mustard dressing"], "normal": {"kcal": 263, "protein": 6.0, "carbs": 50.3, "fat": 6.3, "fibre": 5.5, "grams": 198}, "mini": {"kcal": 158, "protein": 3.6, "carbs": 30.2, "fat": 3.8, "fibre": 3.3, "grams": 119}}, {"n": 34, "name": "Alpine Paneer Toss", "label": "Veg", "cat": "salad", "img": "assets/salads/salad_34.jpg", "ingredients": ["Lettuce", "Grilled paneer cubes", "Broccoli florets", "Red and yellow bell pepper strips", "Carrot strips", "Fresh mint", "Tangy herb dressing"], "normal": {"kcal": 304, "protein": 14.0, "carbs": 15.3, "fat": 22.1, "fibre": 4.1, "grams": 258}, "mini": {"kcal": 182, "protein": 8.4, "carbs": 9.2, "fat": 13.3, "fibre": 2.5, "grams": 155}}, {"n": 35, "name": "Emerald Crisp Bowl", "label": "Veg", "cat": "salad", "img": "assets/salads/salad_35.jpg", "ingredients": ["Spinach", "Asparagus", "Green peas", "Cucumber cubes", "Flaxseeds", "Fresh mint", "Green herb dressing"], "normal": {"kcal": 162, "protein": 5.8, "carbs": 14.1, "fat": 10.1, "fibre": 6.2, "grams": 184}, "mini": {"kcal": 97, "protein": 3.5, "carbs": 8.5, "fat": 6.1, "fibre": 3.7, "grams": 110}}, {"n": 36, "name": "The Sausage Sizzle Bowl", "label": "Non-Veg", "cat": "salad", "img": "assets/salads/salad_36.jpg", "ingredients": ["Grilled chicken sausage rounds", "Sweet corn", "Red onion rings", "Red, yellow and orange bell peppers (diced)", "Lettuce", "Fresh coriander", "Mustard honey dressing"], "normal": {"kcal": 273, "protein": 10.6, "carbs": 25.1, "fat": 15.6, "fibre": 2.9, "grams": 218}, "mini": {"kcal": 164, "protein": 6.4, "carbs": 15.0, "fat": 9.3, "fibre": 1.7, "grams": 131}}, {"n": 37, "name": "Orient Noodle Crunch", "label": "Veg / Non-Veg", "cat": "salad", "img": "assets/salads/salad_37.jpg", "ingredients": ["Soba noodles", "Napa cabbage", "Red cabbage", "Carrot julienne", "Cucumber ribbons", "Spring onion", "Peanuts", "Sesame seeds", "Fresh coriander", "Sesame soy dressing"], "normal": {"kcal": 218, "protein": 9.3, "carbs": 36.2, "fat": 5.2, "fibre": 7.9, "grams": 313}, "mini": {"kcal": 131, "protein": 5.6, "carbs": 21.7, "fat": 3.1, "fibre": 4.7, "grams": 188}}, {"n": 38, "name": "Spiced Kebab Crunch", "label": "Non-Veg", "cat": "salad", "img": "assets/salads/salad_38.jpg", "ingredients": ["Spiced chicken kebab cubes", "Sweet corn", "Red, yellow and green bell peppers (diced)", "Lettuce", "Fresh coriander", "Tangy mustard dressing"], "normal": {"kcal": 249, "protein": 27.7, "carbs": 22.2, "fat": 5.4, "fibre": 2.6, "grams": 233}, "mini": {"kcal": 150, "protein": 16.6, "carbs": 13.3, "fat": 3.3, "fibre": 1.6, "grams": 140}}, {"n": 39, "name": "Tikka Tango Salad", "label": "Non-Veg", "cat": "salad", "img": "assets/salads/salad_39.jpg", "ingredients": ["Chicken tikka cubes", "Cherry tomatoes", "Cucumber", "Lettuce", "Pumpkin seeds", "Fresh mint", "Mint yogurt dressing"], "normal": {"kcal": 224, "protein": 29.6, "carbs": 7.0, "fat": 8.0, "fibre": 1.9, "grams": 246}, "mini": {"kcal": 134, "protein": 17.7, "carbs": 4.2, "fat": 4.8, "fibre": 1.1, "grams": 148}}, {"n": 40, "name": "Kebab & Spinach Medley", "label": "Non-Veg", "cat": "salad", "img": "assets/salads/salad_40.jpg", "ingredients": ["Spinach", "Chicken kebab cubes", "Sweet corn", "Red, yellow and green bell peppers (diced)", "Fresh coriander", "Flaxseeds", "Golden lemon honey dressing"], "normal": {"kcal": 282, "protein": 29.1, "carbs": 23.8, "fat": 8.0, "fibre": 4.4, "grams": 229}, "mini": {"kcal": 169, "protein": 17.5, "carbs": 14.3, "fat": 4.8, "fibre": 2.6, "grams": 137}}, {"n": 41, "name": "Kerala Sadya Salad", "label": "Veg", "cat": "special", "img": "assets/specials/sadya.jpg", "ingredients": ["Red kidney beans", "Sweet corn", "Carrot julienne", "Cucumber cubes", "Bell pepper cubes", "Crumbled cheese", "Lettuce", "Greek yoghurt dressing", "Roasted coconut chutney powder", "Kerala spices", "Curry leaves"], "normal": {"kcal": 328, "protein": 14.0, "carbs": 37.1, "fat": 15.3, "fibre": 9.2, "grams": 330}, "mini": {"kcal": 197, "protein": 8.4, "carbs": 22.2, "fat": 9.2, "fibre": 5.5, "grams": 198}}, {"n": 42, "name": "Payasam Fusion Fruit Bowl", "label": "Veg", "cat": "special", "img": "assets/specials/payasam.jpg", "ingredients": ["Coconut milk", "Milk", "Mango", "Grapes", "Banana", "Apple", "Pomegranate seeds", "Basil seeds (sabja)", "Shredded coconut", "Cardamom", "Dry ginger", "Jaggery"], "normal": {"kcal": 507, "protein": 8.9, "carbs": 51.7, "fat": 33.6, "fibre": 6.1, "grams": 392}, "mini": {"kcal": 304, "protein": 5.3, "carbs": 31.0, "fat": 20.1, "fibre": 3.7, "grams": 235}}, {"n": 43, "name": "Trifle Velvet Bliss", "label": "Egg / Veg", "cat": "special", "img": "assets/specials/trifle.jpg", "ingredients": ["Sponge cake layers", "Strawberry jelly layer", "Vanilla custard", "Cashews", "Almonds", "Poppy seeds"], "normal": {"kcal": 381, "protein": 9.0, "carbs": 48.7, "fat": 17.1, "fibre": 2.0, "grams": 177}, "mini": {"kcal": 228, "protein": 5.4, "carbs": 29.2, "fat": 10.3, "fibre": 1.2, "grams": 106}}, {"n": 44, "name": "Rose Dream", "label": "Veg", "cat": "special", "img": "assets/specials/rose.jpg", "ingredients": ["Milk", "Rose syrup", "Almonds", "Pistachios", "Rose petals"], "normal": {"kcal": 266, "protein": 10.1, "carbs": 28.5, "fat": 13.0, "fibre": 1.1, "grams": 281}, "mini": {"kcal": 159, "protein": 6.0, "carbs": 17.1, "fat": 7.8, "fibre": 0.7, "grams": 169}}];
+  const grid = document.getElementById('grid');
+  const DIET_COLORS = {'Veg':'#2e7d32','Egg / Veg':'#b7791f','Non-Veg':'#c62828','Non-Veg / Egg':'#c62828','Veg / Non-Veg':'#b7791f'};
+  const MATCH = {
+    ALL: () => true,
+    VEG: d => ['Veg','Egg / Veg','Veg / Non-Veg'].includes(d.label),
+    NON_VEG: d => ['Non-Veg','Non-Veg / Egg','Veg / Non-Veg'].includes(d.label),
+    EGG: d => ['Egg / Veg','Non-Veg / Egg'].includes(d.label),
+    SPECIAL: d => d.cat === 'special'
+  };
+  const fmt = v => (Math.round(v*10)/10).toString();
+  function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+  function nutTable(d){
+    const rows = [
+      ['Weight (g)', 'grams', 0],
+      ['Calories (kcal)', 'kcal', 0],
+      ['Protein (g)', 'protein', 1],
+      ['Carbs (g)', 'carbs', 1],
+      ['Fat (g)', 'fat', 1],
+      ['Fibre (g)', 'fibre', 1]
+    ];
+    return `<table class="nut"><thead><tr><th></th><th>Mini bowl</th><th>Normal bowl</th></tr></thead><tbody>` +
+      rows.map(([label,key])=>`<tr><td>${label}</td><td>${fmt(d.mini[key])}</td><td>${fmt(d.normal[key])}</td></tr>`).join('') +
+      `</tbody></table>`;
+  }
+  function render(filter){
+    grid.innerHTML = MENU.filter(MATCH[filter]).map(d => `
+      <article class="dish">
+        <img loading="lazy" src="${d.img}" alt="${esc(d.name)}">
+        <div class="dish-body">
+          <div class="dish-no">${d.cat==='special' ? 'Special' : 'Salad #'+d.n}</div>
+          <h3>${esc(d.name)}</h3>
+          <span class="pill"><i style="background:${DIET_COLORS[d.label]}"></i>${esc(d.label)}</span>
+          <details>
+            <summary>Ingredients &amp; nutrition</summary>
+            <ul class="ing">${d.ingredients.map(i=>`<li>${esc(i)}</li>`).join('')}</ul>
+            ${nutTable(d)}
+          </details>
+        </div>
+      </article>`).join('');
+  }
+  document.querySelectorAll('.chip').forEach(btn=>{
+    btn.addEventListener('click',()=>{
+      document.querySelectorAll('.chip').forEach(b=>b.setAttribute('aria-pressed','false'));
+      btn.setAttribute('aria-pressed','true');
+      render(btn.dataset.filter);
+    });
+  });
+  render('ALL');
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  document.querySelectorAll('nav.menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('open')));
+</script>
+<script>
+  // reveal on scroll
+  const io = new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} }),{threshold:0.05});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
